@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brownie Cult | Aesthetic Brownies & Cakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="assets/Title_logo.webp" type="image/x-icon">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="main-header" role="banner">
+        <nav role="navigation" aria-label="Main Navigation">
+            <div class="logo">Brownie Cult</div>
+            <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#menu-section">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#order">Order</a></li>
+            </ul>
+        </nav>
+        <!-- Mobile Nav Overlay -->
+        <div class="mobile-nav-overlay">
+            <button class="close-nav" aria-label="Close navigation menu">&times;</button>
+            <ul class="mobile-nav-links">
+                <li><a href="#hero-animation">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#order">Order</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero-animation" class="scroll-container" aria-label="Interactive Brownie Animation">
+            <div id="loading-indicator" class="loader-overlay">
+                <div class="loader-scene">
+                    <div class="brownie-pan">
+                        <div class="steam-group">
+                            <div class="steam"></div>
+                            <div class="steam"></div>
+                            <div class="steam"></div>
+                        </div>
+                        <div class="brownie-block">
+                            <div class="brownie-shine"></div>
+                            <div class="brownie-crack"></div>
+                            <div class="drip-wrap">
+                                <div class="drip"></div>
+                                <div class="drip"></div>
+                                <div class="drip"></div>
+                            </div>
+                        </div>
+                        <div class="pan-rim"></div>
+                        <div class="pan-body"></div>
+                    </div>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="load-progress"></div>
+                </div>
+                <p class="loader-label">Baking the experience...</p>
+            </div>
+
+            <div class="sticky-wrapper">
+                <canvas id="hero-canvas" role="img" aria-label="Brownie Cult hero animation"></canvas>
+
+                <div class="hero-content">
+                    <h1 class="hero-title">Handcrafted brownies & aesthetic cakes</h1>
+                    <p class="hero-subtitle">Made with love, designed to feel</p>
+                    <div class="hero-ctas">
+                        <a href="#menu" class="cta-button">Explore Menu</a>
+                        <a href="#order" class="cta-button secondary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fallback for no-js -->
+            <noscript>
+                <div class="no-js-fallback">
+                    <img src="assets/hero_brownie.webp" alt="Delicious Brownie" class="fallback-image">
+                    <div class="fallback-content">
+                        <h1>Handcrafted brownies & aesthetic cakes</h1>
+                        <p>Experience the rich, fudgy texture of our hand-crafted brownies.</p>
+                    </div>
+                </div>
+            </noscript>
+        </section>
+
+        <!-- Signature Products Section -->
+        <section id="menu" class="content-section reveal">
+            <span class="section-subtitle">What We Do Best</span>
+            <h2 class="section-title">Our Signature</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="assets/Product_showcase.webp" alt="Jar Cakes" loading="lazy" width="800" height="600">
+                    </div>
+                    <div class="product-info">
+                        <h3>Our Products</h3>
+                        <p>Aesthetic, minimal cakes designed for your most precious celebrations.</p>
+                        <a href="#order" class="btn-text">Order Now →</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="assets/Candle_cake.webp" alt="CUstomised Cake" loading="lazy" width="800"
+                            height="600">
+                    </div>
+                    <div class="product-info">
+                        <h3>Customised Cakes</h3>
+                        <p>Customised design for all birthday and anniversaries ❤️</p>
+                        <a href="https://wa.me/YOURPHONENUMBER" class="btn-text">Contact
+                            Us</a><!-- Replace with your WhatsApp number in format: countrycode+number -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Gallery Section -->
+        <section id="gallery" class="gallery-section reveal">
+            <center>
+                <span class="section-subtitle">Our Creations</span>
+                <h2 class="section-title">A Taste of What We Bake</h2>
+            </center>
+            <div class="masonry-grid">
+                <!-- 1: Brownie -->
+                <div class="masonry-item item-1">
+                    <img src="assets/Brownie.webp" alt="Texture" loading="lazy" width="800" height="600">
+                    <div class="masonry-overlay"><span>Brownies</span></div>
+                </div>
+                <!-- 2: Jar Cake -->
+                <div class="masonry-item item-2">
+                    <img src="assets/Jar_Cakes.webp" alt="Jar Cake" loading="lazy" width="800" height="600">
+                    <div class="masonry-overlay"><span>Jar Cakes</span></div>
+                </div>
+                <!-- 3: brownie slabs (Tall) -->
+                <div class="masonry-item item-3">
+                    <img src="assets/Brownie_slabs.webp" alt="Brownie Slabs" loading="lazy" width="800" height="1200">
+                    <div class="masonry-overlay"><span>Brownie Slabs</span></div>
+                </div>
+                <!-- 4: Hero Brownie -->
+                <div class="masonry-item item-4">
+                    <img src="assets/Mousse_cake.webp" alt="Hero Brownie" loading="lazy" width="800" height="600">
+                    <div class="masonry-overlay"><span>Mousse Cakes</span></div>
+                </div>
+                <!-- 5: Triple Stack -->
+                <div class="masonry-item item-5">
+                    <img src="assets/Mango_Shooter.webp" alt="Mango Shooter" loading="lazy" width="800" height="600">
+                    <div class="masonry-overlay"><span>Mango Shooter</span></div>
+                </div>
+                <!-- 6: Cheese Cake (Wide) -->
+                <div class="masonry-item item-6">
+                    <img src="assets/Cheese_Cake.webp" alt="Cheese Cake" loading="lazy" width="1600" height="600">
+                    <div class="masonry-overlay"><span>Cheese Cakes</span></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Menu Section -->
+        <section id="menu-section" class="menu-section reveal">
+            <span class="section-subtitle">Explore Our Menu</span>
+            <h2 class="section-title">What's Cooking</h2>
+            
+            <div class="menu-container">
+                <div class="menu-category">
+                    <h3 class="category-title">Brownies</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Classic Fudgy Brownies</h4>
+                                <span class="price">₹200</span>
+                            </div>
+                            <p class="item-description">Rich, dense, and perfectly fudgy. Our signature brownie that started it all.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Brownie Slabs</h4>
+                                <span class="price">₹1,200</span>
+                            </div>
+                            <p class="item-description">Perfect for sharing. Comes in 6-piece or 12-piece packs.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Chocolate Marble Brownies</h4>
+                                <span class="price">₹250</span>
+                            </div>
+                            <p class="item-description">Swirled with white chocolate for a elegant twist.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3 class="category-title">Cakes</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Jar Cakes</h4>
+                                <span class="price">₹350</span>
+                            </div>
+                            <p class="item-description">Beautifully layered cakes in a jar. Choose from chocolate, vanilla, or matcha.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Mousse Cakes</h4>
+                                <span class="price">₹400</span>
+                            </div>
+                            <p class="item-description">Light, fluffy, and utterly delicious. Perfect for those who love elegance.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cheesecake</h4>
+                                <span class="price">₹450</span>
+                            </div>
+                            <p class="item-description">Creamy and indulgent. Available in classic and fruit-infused flavors.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3 class="category-title">Specialty</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Mango Shooter</h4>
+                                <span class="price">₹200</span>
+                            </div>
+                            <p class="item-description">Refreshing mango-based shooter. Perfect for summer celebrations.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Customized Cakes</h4>
+                                <span class="price">Enquire</span>
+                            </div>
+                            <p class="item-description">Design your perfect cake. Contact us for custom orders and pricing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="about-section reveal">
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="assets/Birthday_Cake.webp" alt="Brownie Cult Story" loading="lazy" width="800"
+                        height="1000">
+                </div>
+                <div class="about-text">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">A homegrown dessert brand based in Chennai</h2>
+                    <p>Every brownie is handcrafted with attention to detail. We believe that desserts shouldn't just
+                        taste good—they should feel like an experience. From our signature fudgy slabs to our minimal
+                        candle cakes, every piece is a labor of love.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section reveal">
+            <div class="features-container">
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Made with Love</h3>
+                    <p>Every batch is crafted with care and attention to detail, just like grandma used to make.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Quality Ingredients</h3>
+                    <p>We source premium, locally-sourced ingredients whenever possible for the best flavor.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔖</div>
+                    <h3>Time-Tested Recipes</h3>
+                    <p>Our recipes have been perfected over years of baking, combining tradition with creativity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🕐</div>
+                    <h3>Freshly Baked</h3>
+                    <p>Everything is made to order, ensuring you receive your treats at peak freshness.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Section -->
+        <section id="order" class="order-section reveal">
+            <div class="order-card">
+                <h2 class="section-title">Ready to indulge?</h2>
+                <p>Order seamlessly via WhatsApp or reach out to us on Instagram for custom requests.</p>
+                <div class="order-actions">
+                    <a href="https://wa.me/YOURPHONENUMBER" class="cta-button">Order via
+                        WhatsApp</a><!-- Replace with your WhatsApp number in format: countrycode+number -->
+                    <a href="https://www.instagram.com/_.brownie_cult._" class="cta-button secondary">DM on
+                        Instagram</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-section footer-brand">
+                    <h3 class="logo">Brownie Cult</h3>
+                    <p>Handcrafted brownies & aesthetic cakes made with love in small batches. From our kitchen to your table.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">QUICK LINKS</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#order">Order</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">CONNECT WITH US</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/_.brownie_cult._" aria-label="Instagram" class="social-icon">📱</a>
+                        <a href="https://wa.me/YOURPHONENUMBER" aria-label="WhatsApp" class="social-icon">💬</a>
+                        <a href="mailto:hello@brownie-cult.com" aria-label="Email" class="social-icon">✉️</a>
+                    </div>
+                    <p class="contact-info">
+                        <strong>Chennai, India</strong><br>
+                        <a href="tel:+919876543210" style="color: inherit; text-decoration: none;">(555) 123-4567</a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Brownie Cult | All rights reserved.</p>
+                <p class="footer-tagline">Designed to feel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" aria-label="Scroll to top">
+        <span>&uarr;</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
